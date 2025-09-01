@@ -1,0 +1,8 @@
+# Ignorar arquivos e pastas desnecessários para o GitHub
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+Thumbs.db
+.vscode/

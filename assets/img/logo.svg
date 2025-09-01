@@ -1,0 +1,7 @@
+<svg width="180" height="60" viewBox="0 0 180 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="60" rx="16" fill="#1e2a38"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffd700">my dreams</text>
+  <text x="50%" y="75%" dominant-baseline="middle" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#fff">joinville</text>
+  <path d="M30 45 L40 35 L50 45" stroke="#ffd700" stroke-width="2" fill="none"/>
+  <rect x="38" y="40" width="4" height="5" fill="#ffd700"/>
+</svg>
